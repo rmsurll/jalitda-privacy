@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>잘있다 계정 및 데이터 삭제 안내</title>
+<style>
+  :root{
+    --bg:#FBF7F1; --card:#fff; --ink:#2C2A26; --ink2:#6f685e; --line:#EAE2D6;
+    --terra:#C96F4A; --terra-soft:#F7E9E0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#201d19; --card:#2a2621; --ink:#F1EBE2; --ink2:#b3ab9e; --line:#3a352e; --terra:#e08a63; --terra-soft:#3a2a22; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:48px 22px 72px}
+  header{border-bottom:2px solid var(--terra); padding-bottom:20px; margin-bottom:12px}
+  .brand{display:inline-block; font-weight:800; color:var(--terra); font-size:14px; letter-spacing:.02em}
+  h1{font-size:clamp(24px,5vw,32px); margin:8px 0 6px; font-weight:800}
+  .date{color:var(--ink2); font-size:13.5px; margin:0}
+  .intro{color:var(--ink2); font-size:15px; margin:22px 0 8px}
+  h2{font-size:18px; margin:38px 0 10px; font-weight:800}
+  h2 .n{color:var(--terra); margin-right:8px}
+  p{margin:10px 0}
+  ul,ol{margin:10px 0; padding-left:20px}
+  li{margin:6px 0}
+  strong{font-weight:700}
+  .table-scroll{overflow-x:auto; margin:14px 0}
+  table{border-collapse:collapse; width:100%; font-size:14px; min-width:420px}
+  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  th{background:var(--terra-soft); font-weight:700; white-space:nowrap}
+  .note{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:16px 0; font-size:14.5px}
+  a{color:var(--terra)}
+  footer{margin-top:44px; padding-top:18px; border-top:1px solid var(--line); color:var(--ink2); font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand">잘있다</span>
+    <h1>계정 및 데이터 삭제 안내</h1>
+    <p class="date">앱 이름: 잘있다 · 개발자: 잘있다 팀</p>
+  </header>
+
+  <p class="intro">잘있다 계정과 그에 연결된 모든 데이터는 언제든지 삭제할 수 있습니다. 아래 두 가지 방법 중 편한 쪽을 이용해 주세요.</p>
+
+  <h2><span class="n">1</span>앱에서 직접 삭제 (즉시)</h2>
+  <ol>
+    <li>잘있다 앱을 엽니다.</li>
+    <li><strong>설정</strong> 탭으로 이동합니다.</li>
+    <li>화면 맨 아래의 <strong>「계정 삭제」</strong> 버튼을 누릅니다.</li>
+    <li>안내를 확인하고 삭제를 진행하면 <strong>즉시</strong> 계정과 데이터가 삭제됩니다.</li>
+  </ol>
+
+  <h2><span class="n">2</span>이메일로 삭제 요청 (앱을 쓸 수 없는 경우)</h2>
+  <p>앱을 지웠거나 사용할 수 없는 상태라면, 아래 주소로 삭제를 요청해 주세요. 요청 확인 후 <strong>7일 이내</strong>에 처리하고 결과를 회신합니다.</p>
+  <ul>
+    <li>이메일: <a href="mailto:im.changhuiii@gmail.com">im.changhuiii@gmail.com</a></li>
+    <li>제목 예시: "잘있다 계정 삭제 요청"</li>
+    <li>본인 확인을 위해 앱에서 쓰던 <strong>표시 이름</strong>과 <strong>가족 초대 코드</strong>(아는 경우)를 함께 적어 주세요.</li>
+  </ul>
+
+  <h2><span class="n">3</span>삭제되는 데이터</h2>
+  <div class="table-scroll">
+  <table>
+    <tr><th>데이터</th><th>처리</th></tr>
+    <tr><td>표시 이름(프로필)</td><td>즉시 삭제</td></tr>
+    <tr><td>안부 기록(감정 상태·메모)</td><td>즉시 삭제</td></tr>
+    <tr><td>콕 찌르기 기록</td><td>즉시 삭제</td></tr>
+    <tr><td>가족 그룹 소속 정보</td><td>즉시 삭제 (다른 가족의 그룹은 유지됩니다)</td></tr>
+    <tr><td>알림 주소(푸시 토큰)</td><td>즉시 삭제</td></tr>
+    <tr><td>계정(익명 ID·복구용 내부 이메일)</td><td>즉시 삭제</td></tr>
+  </table>
+  </div>
+
+  <div class="note">
+    삭제는 <strong>되돌릴 수 없으며</strong>, 계정 복구 코드로도 되살릴 수 없습니다.
+    서버 운영상 자동 생성되는 백업본에 남은 데이터는 최대 30일 이내에 순차적으로 파기됩니다.
+    추가 보관되는 데이터는 없습니다.
+  </div>
+
+  <h2><span class="n">4</span>일부 데이터만 지우고 싶다면</h2>
+  <ul>
+    <li>오늘 남긴 안부는 앱의 체크인 화면에서 <strong>「오늘 안부 지우기」</strong>로 삭제할 수 있습니다.</li>
+    <li>특정 가족 그룹과의 연결만 끊으려면 가족 탭에서 <strong>「그룹 나가기」</strong>를 이용하세요. 계정은 유지됩니다.</li>
+  </ul>
+
+  <p>개인정보 처리에 관한 자세한 내용은 <a href="./index.html">개인정보처리방침</a>을 참고해 주세요.</p>
+
+  <footer>문의: 임창희 · im.changhuiii@gmail.com<br/>© 잘있다</footer>
+</div>
+</body>
+</html>
